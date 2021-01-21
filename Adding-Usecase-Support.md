@@ -1,7 +1,7 @@
 # Adding new Usecase to Trust Platform Design Suite
 Trust Platform Design Suite usecases are built around Application and Core packages provided by Design Suite, usecase Notebooks, usecase Python scripts and usecase firmware project based on MPLABX IDE. All the building blocks are provided as part of Application and Core packages. Users can add their custom usecases by providing Notebook, Python scripts and MPLABX IDE based firmware project to integrate into Core package. Once it is integrated with Core package, it would be available along with other usecase for all other users.
 
-Microchip provides an usecase template to get started with this process. It can be cloned/forked/downloaded from [TPDS Usecase Template](https://github.com/SPGTools/tpds_usecase_template). The template contains example Python scripts, Notebook and Firmware.
+Microchip provides an usecase template to get started with this process. It can be cloned/forked/downloaded from [TPDS Usecase Template](https://github.com/KalyanCManukonda/tpds_test). The template contains example Python scripts, Notebook and Firmware.
 
 ### Python scripts
 These are the functional blocks of the Usecase. Each executable script will be pointed to a method in these scripts and is expected to execute on click. Refer to assets/python/template/template.py for reference.
