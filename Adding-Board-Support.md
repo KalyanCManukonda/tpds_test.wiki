@@ -13,7 +13,7 @@ The following are the details required to review the board addition into Trust P
 3. Trust Platform Sub-family(ies) available on the board
 4. List of existing usecases to support along with their Firmware Applications
 5. Kit Protocol Parser hex file
-6. Usecase package as mentioned in [Adding-Usecase-Support](Adding-Usecase-Support.md) for new usecases
+6. Usecase package as mentioned in [[Adding-Usecase-Support]] for new usecases
 
 ## Integrating with Trust Platform Design Suite
 Once the Board package is available, it is important to have this as part of the Trust Platform Design Suite. Prior to adding the usecase to Design Suite, users can verify the functionality locally. After verifying the content locally and ready to publish to Design Suite, follow the instructions in [Adding to Design Suite](#Adding-to-Design-Suite).

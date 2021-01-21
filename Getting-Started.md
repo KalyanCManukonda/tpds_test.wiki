@@ -72,4 +72,4 @@ The individual sub-family page provides the necessary details to generate tehe S
 6. The production provisioning package should be sent to Microchip provisoning service through Microchip Technical Support Portal.
 
 ## Contributions
-Microchip welcomes contributions to add custom development kits and additional usecases from third parties. Refer to [Contributions](Contributions.md) section for details.
+Microchip welcomes contributions to add custom development kits and additional usecases from third parties. Refer to [[Contributions]] section for details.

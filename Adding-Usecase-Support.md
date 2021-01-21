@@ -22,7 +22,7 @@ The firmware provides option to execute the usecase related code on the embedded
 ## Integrating with Trust Platform Design Suite
 On completing the usecase development, its most important to run this as part of the Trust Platform Design Suite. Prior to adding the usecase to Design Suite, user needs to verify the functionality locally. After verifying the package locally and ready to publish to Design Suite, follow the instructions in [Adding to Design Suite](#Adding-to-Design-Suite).
 
-It is also important to have the development kit support to Design Suite prior to reflecting this usecase under that kit. Refer to [Adding-Board-Support](Adding-Board-Support.md) for details on adding the development kit support.
+It is also important to have the development kit support to Design Suite prior to reflecting this usecase under that kit. Refer to [[Adding-Board-Support]] for details on adding the development kit support.
 
 ### Adding to local path
 Trying the newly implemented usecase on local installation is always a good idea and it helps to set it correctly. Since the Trust Platform Design Suite is fully located in local system, it is possible to add the new usecase by following the below sequence,

@@ -17,7 +17,8 @@ The Trust Platform Design Suite includes Anaconda (Python distribution) and Jupy
 ## Installation Instructions
 ### Windows
 1. Download and run the installer
-![](images/1.png)
+
+    ![](images/1.png)
 2. Review and accept the end-user license agreement terms. Then, select the installation type as Just Me (recommended).
 
     ![](images/2.png)

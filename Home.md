@@ -7,4 +7,4 @@ The Trust Platform Design suite helps you with:
 
 The Trust Platform Design Suite includes Anaconda (Python distribution) and Jupyter Notebook (open-sourced Python-based application). Jupyter Notebook communicates with a secure element on the CryptoAuth Trust Platform development board to provision it for specific use case. The CryptoAuth Trust Platform board includes all three Trust Platform devices: [Trust&GO](https://www.microchip.com/design-centers/security-ics/trust-platform/trust-go) (pre-configured and pre-provisioned black box), [TrustFLEX](https://www.microchip.com/design-centers/security-ics/trust-platform/trustflex) (pre-configured), and [TrustCUSTOM](https://www.microchip.com/design-centers/security-ics/trust-platform/trustcustom) (full custom).
 
-Refer to [Installation Steps](Installation-steps.md) and [Getting Started](Getting-Started.md) sections for further details.
+Refer to [[Installation Steps]] and [[Getting Started]] sections for further details.
