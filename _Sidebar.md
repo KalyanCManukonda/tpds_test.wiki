@@ -1,6 +1,4 @@
 1. [[Welcome]]
-2. [[Installation-steps]]
-3. [[Getting-Started]]
-3. [[Contributions]]
+2. [[Contributions]]
     1. [[Adding-Usecase-Support]]
     2. [[Adding-Board-Support]]
